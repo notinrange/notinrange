@@ -1,21 +1,14 @@
 <h1 align="center">Hi 👋, I'm Rahul Kumar</h1>
-<h3 align="center">Software Developer specializing in Full-stack development, AI/ML, Generative AI and LLMs. Currently, Software Engineer at StudyPad Pvt Ltd</h3>
+<h3 align="center">AI Engineer specializing in Full-stack development, AI/ML, Generative AI and LLMs. Currently, AI Engineer at Customer Insights AI
+</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=notinrange&label=Profile%20views&color=0e75b6&style=flat" alt="notinrange" /> </p>
 
 <p align="left"> <a href="https://twitter.com/rahulkr54678274" target="blank"><img src="https://img.shields.io/twitter/follow/rahulkr54678274?logo=twitter&style=for-the-badge" alt="rahulkr54678274" /></a> </p>
 
-- 🌱 I’m currently exploring **SpringBoot and React**
+- 📫 contact me **rahulkumarpodddar0703@gmail.com**
+- 📄 Know about my experiences [Rahul_Kumar_Resume.pdf](https://github.com/user-attachments/files/36609117/Rahul_Kumar_Resume.pdf)
 
-- 👯 I’m looking to collaborate on **LLMs related project** and building my side project which is secret
-
-- 💬 Ask me about **Data Science, Development, Cloud Services, Automation**
-
-- 📫 How to reach me **rahulkumarpodddar0703@gmail.com**
-
-- 📄 Know about my experiences [Resume Link](https://drive.google.com/file/d/1xLbBbYBIFKPFHGlWjImmeTV4RPvQJ5YK/view?usp=sharing)
-
-- ⚡ Fun fact **I think can do both Development and Data Science.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
