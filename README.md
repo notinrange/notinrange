@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://twitter.com/rahulkr54678274" target="blank"><img src="https://img.shields.io/twitter/follow/rahulkr54678274?logo=twitter&style=for-the-badge" alt="rahulkr54678274" /></a> </p>
 
-- 📫 contact me **rahulkumarpodddar0703@gmail.com**
+- 📫 contact me **rahulkumarpoddar0703@gmail.com**
 - 📄 Know about my experiences [Rahul_Kumar_Resume.pdf](https://github.com/user-attachments/files/36609117/Rahul_Kumar_Resume.pdf)
 
 
